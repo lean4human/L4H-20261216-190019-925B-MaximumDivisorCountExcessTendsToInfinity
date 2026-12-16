@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-190019-925B-MaximumDivisorCountExcessTendsToInfinity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "35df3aab12305367df06b0258fbcdec33d089f021d7a415d726a9825e30bab20",
+      "source": {
+        "revision": "07af939701ec78175e8736a7689ff334197e8200",
+        "path": "README.md",
+        "sha256": "57ea106a0b734861ff1e7eed9ed8ae77a32c16a7a215852896127a9e90ea562b",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 1, printed p. 72 (PDF p. 2), the first sentence after the definition of the maximum excess for an arithmetic function.",
+        "prior_credit": "Paul Erdős proposed divergence of the maximum excess for the divisor-count function."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $m$, let $d(m)$ be the number of its positive divisors.\n\nFor each integer $n\\ge 2$, define\n$$\nH_d(n)=\\max_{1\\le m<n}\\bigl(m+d(m)-n\\bigr).\n$$\nErdős suggested that $H_d(n)\\to+\\infty$ as $n\\to\\infty$.",
+          "title": "Divergence of the maximum divisor-count excess (Erdős Problem 647)",
+          "value": "The threshold formulation captures eventual growth at every sufficiently large endpoint."
+        },
+        "zh": {
+          "statement": "对每个正整数 $m$，记 $d(m)$ 为它的正约数个数。\n\n对每个整数 $n\\ge 2$，定义\n$$\nH_d(n)=\\max_{1\\le m<n}\\bigl(m+d(m)-n\\bigr).\n$$\n埃尔德什提出，当 $n\\to\\infty$ 时，可能有 $H_d(n)\\to+\\infty$。",
+          "title": "最大约数计数超出量趋于无穷（埃尔德什第 647 题）",
+          "value": "用逐阈值表述刻画最大超出量在所有充分大端点上的增长。"
+        }
+      }
+    }
+  }
 }
